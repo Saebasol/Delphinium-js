@@ -10,6 +10,7 @@ export interface RawGalleryInfoData {
   date: string;
   galleryurl: string;
   id: number;
+  nhentaigalleryid?: number | null;
   japanese_title: string | null;
   language_localname: string;
   language_url: string;
@@ -35,6 +36,7 @@ export class GalleryInfo {
   public readonly date: Date;
   public readonly galleryurl: string;
   public readonly id: number;
+  public readonly nhentaigalleryid: number | null;
   public readonly japaneseTitle: string | null;
   public readonly languageLocalname: string;
   public readonly languageUrl: string;
@@ -59,6 +61,7 @@ export class GalleryInfo {
     this.date = new Date(data.date);
     this.galleryurl = data.galleryurl;
     this.id = data.id;
+    this.nhentaigalleryid = data.nhentaigalleryid ?? null;
     this.japaneseTitle = data.japanese_title ?? null;
     this.languageLocalname = data.language_localname;
     this.languageUrl = data.language_url;

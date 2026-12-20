@@ -5,7 +5,7 @@ import { Size } from '../src';
 describe('Thumbnail', () => {
   test('fetches single thumbnail correctly', async () => {
     const thumbnail = await global.client.hitomi.getThumbnail({
-      id: 1,
+      id: 19504,
       size: Size.SMALLSMALL,
       single: true
     });
@@ -16,7 +16,7 @@ describe('Thumbnail', () => {
 
   test('fetches multiple thumbnails correctly', async () => {
     const thumbnail = await global.client.hitomi.getThumbnail({
-      id: 1,
+      id: 19504,
       size: Size.SMALLSMALL,
       single: false
     });
@@ -27,7 +27,7 @@ describe('Thumbnail', () => {
 
   test('fetches thumbnail with smallsmall size correctly', async () => {
     const thumbnail = await global.client.hitomi.getThumbnail({
-      id: 1,
+      id: 19504,
       size: Size.SMALLSMALL,
       single: true
     });
@@ -38,7 +38,7 @@ describe('Thumbnail', () => {
 
   test('fetches thumbnail with small size correctly', async () => {
     const thumbnail = await global.client.hitomi.getThumbnail({
-      id: 1,
+      id: 19504,
       size: Size.SMALL,
       single: true
     });
@@ -49,7 +49,7 @@ describe('Thumbnail', () => {
 
   test('fetches thumbnail with smallbig size correctly', async () => {
     const thumbnail = await global.client.hitomi.getThumbnail({
-      id: 1,
+      id: 19504,
       size: Size.SMALLBIG,
       single: true
     });
@@ -60,7 +60,7 @@ describe('Thumbnail', () => {
 
   test('fetches thumbnail with big size correctly', async () => {
     const thumbnail = await global.client.hitomi.getThumbnail({
-      id: 1,
+      id: 19504,
       size: Size.BIG,
       single: true
     });
