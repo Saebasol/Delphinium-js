@@ -10,7 +10,7 @@ export interface RawGalleryInfoData {
   date: string;
   galleryurl: string;
   id: number;
-  nhentaigalleryid?: number | null;
+  nhentaigalleryid: number | null;
   japanese_title: string | null;
   language_localname: string;
   language_url: string;

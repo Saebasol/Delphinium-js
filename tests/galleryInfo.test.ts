@@ -12,9 +12,10 @@ describe('GalleryInfo', () => {
     expect(galleryInfo.datepublished).toBeInstanceOf(Date);
   }, 30000);
 
-  test('handles an optional nhentaigalleryid', () => {
+  test('handles a nullable nhentaigalleryid', () => {
     const data: RawGalleryInfoData = {
       id: 19504,
+      nhentaigalleryid: null,
       date: '2023-08-12T10:10:00',
       galleryurl: '/galleries/19504.html',
       japanese_title: null,
@@ -39,7 +40,6 @@ describe('GalleryInfo', () => {
     };
 
     expect(new GalleryInfo(data).nhentaigalleryid).toBeNull();
-    expect(new GalleryInfo({ ...data, nhentaigalleryid: null }).nhentaigalleryid).toBeNull();
     const galleryInfo = new GalleryInfo({ ...data, nhentaigalleryid: 467613 });
     expect(galleryInfo.id).toBe(19504);
     expect(galleryInfo.nhentaigalleryid).toBe(467613);
